@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/3ebx_u63hiwd6.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"L7hRJs3qOmBU00cKCHNg1","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"wTxLBi0m3_rWbA3AGblCy","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
